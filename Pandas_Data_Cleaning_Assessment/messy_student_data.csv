@@ -1,0 +1,13 @@
+Student_ID, Name ,Age,Marks,City,Attendance
+S001, Priya ,20,85, Mumbai ,92
+S002,Rahul,21,90,Pune,88
+S003,Amit,,78,Mumbai,95
+S004,Sneha,22,, Delhi ,91
+S005,Kavya,19,eighty,Nashik,89
+S006,Arjun,twenty,76,Pune,84
+S007,Meera,20,88,,90
+S008, Rohan,23,72,Thane,87
+S009,Isha,21,91,Mumbai,93
+S010,Dev,20,80,Pune,86
+S001, Priya ,20,85, Mumbai ,92
+S011,Neha ,22,89, Mumbai, 
